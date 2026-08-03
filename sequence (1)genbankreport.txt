@@ -1,0 +1,25 @@
+============================================================
+GENBANK EXPLORER REPORT
+============================================================
+
+ID : NM_000518.5
+Name : NM_000518
+Description : Homo sapiens hemoglobin subunit beta (HBB), mRNA
+Organism : Homo sapiens
+Sequence Length : 628 bp
+
+FEATURE SUMMARY
+----------------------------------------
+source               : 1
+gene                 : 1
+exon                 : 3
+misc_feature         : 38
+CDS                  : 1
+mat_peptide          : 2
+regulatory           : 1
+polyA_site           : 1
+
+GC Content : 0.00%
+Total Features : 48
+Genes Displayed : 1
+Proteins Displayed : 1

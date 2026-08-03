@@ -1,0 +1,22 @@
+============================================================
+GENBANK EXPLORER REPORT
+============================================================
+
+ID : AE005174.2
+Name : AE005174
+Description : Escherichia coli O157:H7 str. EDL933 genome
+Organism : Escherichia coli O157:H7 str. EDL933
+Sequence Length : 5528445 bp
+
+FEATURE SUMMARY
+----------------------------------------
+source               : 1
+gene                 : 5478
+CDS                  : 5349
+rRNA                 : 22
+tRNA                 : 98
+misc_RNA             : 8
+
+Total Features : 10956
+Genes Displayed : 5478
+Proteins Displayed : 5349
