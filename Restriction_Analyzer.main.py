@@ -2,7 +2,7 @@ from Bio import SeqIO
 from Bio.Restriction import EcoRI, BamHI, HindIII, NotI
 
 
-input_file="sample.fasta2"
+input_file="sample.fasta"
 output_file="report2.txt"
 
 enzymes = [EcoRI, BamHI, HindIII, NotI]

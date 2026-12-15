@@ -1,0 +1,10 @@
+==================================================
+DNA MOTIF FINDER REPORT
+==================================================
+
+Sequence ID : Human_DNA
+Sequence Length : 31
+
+Motif : GATC
+
+Motif Not Found

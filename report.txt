@@ -1,0 +1,74 @@
+========== FASTA ANALYSIS REPORT ==========
+
+Sequence ID : Human_gene
+Description : Human_gene
+Length      : 33 bp
+GC Content  : 51.52%
+
+Nucleotide Count
+A : 8
+T : 8
+G : 10
+C : 7
+
+RNA Sequence
+AUGGCGAUCGAUCGAUCGAUCGUAGCUAGCUAG
+
+Protein Sequence
+MAIDRSIVAS*
+
+Reverse Complement
+CTAGCTAGCTACGATCGATCGATCGATCGCCAT
+
+--------------------------------------------------
+
+Sequence ID : Bacteria_gene
+Description : Bacteria_gene
+Length      : 29 bp
+GC Content  : 72.41%
+
+Nucleotide Count
+A : 4
+T : 4
+G : 11
+C : 10
+
+RNA Sequence
+AUGCGCGCGCGCGAUAUAUCGCGCGCGCG
+
+Protein Sequence
+MRARDISRA
+
+Reverse Complement
+CGCGCGCGCGATATATCGCGCGCGCGCAT
+
+--------------------------------------------------
+
+Sequence ID : Plant_gene
+Description : Plant_gene
+Length      : 27 bp
+GC Content  : 48.15%
+
+Nucleotide Count
+A : 7
+T : 7
+G : 7
+C : 6
+
+RNA Sequence
+AUGAAAUUUGGGCCCAAAUUUGGGCCC
+
+Protein Sequence
+MKFGPKFGP
+
+Reverse Complement
+GGGCCCAAATTTGGGCCCAAATTTCAT
+
+--------------------------------------------------
+
+
+========== SUMMARY ==========
+Total Sequences : 3
+Average Length  : 29.67 bp
+Longest Sequence: Human_gene (33 bp)
+Shortest Sequence: Plant_gene (27 bp)

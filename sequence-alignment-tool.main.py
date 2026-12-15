@@ -3,7 +3,7 @@ from Bio import  Align
 
 
 
-input_file1="sample1.fasta"
+input_file1="sample.fasta"
 input_file2="sample2.fasta"
 
 output_file="alignment_report.txt "

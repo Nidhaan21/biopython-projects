@@ -1,0 +1,56 @@
+--------------------------------------------------
+RESTRICTION ENZYME ANALYSIS REPORT 
+--------------------------------------------------
+
+Sequence ID : Human_gene
+Description : Human_gene
+DNA Length  : 33 bp
+Sequence    :
+ATGGCGATCGATCGATCGATCGTAGCTAGCTAG
+
+Restriction Enzyme Analysis
+----------------------------------------
+Sequence ID : Bacteria_gene
+Description : Bacteria_gene
+DNA Length  : 29 bp
+Sequence    :
+ATGCGCGCGCGCGATATATCGCGCGCGCG
+
+Restriction Enzyme Analysis
+----------------------------------------
+Sequence ID : Plant_gene
+Description : Plant_gene
+DNA Length  : 27 bp
+Sequence    :
+ATGAAATTTGGGCCCAAATTTGGGCCC
+
+Restriction Enzyme Analysis
+----------------------------------------
+
+Enzyme : EcoRI
+Recognition Site : GAATTC
+No restriction site found.
+
+==================================================
+
+
+Enzyme : BamHI
+Recognition Site : GGATCC
+No restriction site found.
+
+==================================================
+
+
+Enzyme : HindIII
+Recognition Site : AAGCTT
+No restriction site found.
+
+==================================================
+
+
+Enzyme : NotI
+Recognition Site : GCGGCCGC
+No restriction site found.
+
+==================================================
+

@@ -1,0 +1,26 @@
+============================================================
+PAIRWISE DNA SEQUENCE ALIGNMENT REPORT
+============================================================
+
+Sequence 1 ID : Human_gene
+Sequence 1    : ATGGCGATCGATCGATCGATCGTAGCTAGCTAG
+
+Sequence 2 ID : Chimpanzee
+Sequence 2    : ATGGCCAACCATATGCC
+
+Best Alignment
+------------------------------------------------------------
+target            0 ATGGCGATCGATCGATCGATCGTAGCTAGCTAG 33
+                  0 |||||---|-|.|.||--||----||---|--- 33
+query             0 ATGGC---C-AACCAT--AT----GC---C--- 17
+
+------------------------------------------------------------
+Alignment Score  : -9.0
+Alignment Length : 33
+Matches          : 15
+Mismatches       : 2
+Gaps             : 16
+DNA Similarity   : 45.45%
+
+============================================================
+End of Report

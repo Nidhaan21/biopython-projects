@@ -1,0 +1,18 @@
+============================================================
+MULTIPLE SEQUENCE ALIGNMENT REPORT
+============================================================
+
+Number of sequences : 4
+Alignment length    : 21 bp
+
+ALIGNMENT
+------------------------------------------------------------
+Sequence_1      ATGCGTACGATCGATCGATCG
+Sequence_2      ATGCGTACGATCGATCAATCG
+Sequence_3      ATGCGTACGATGGATCGATCG
+Sequence_4      ATGCGTACGATCGATCGATCA
+
+CONSERVATION
+------------------------------------------------------------
+Conserved positions : 18
+Conservation        : 85.71%

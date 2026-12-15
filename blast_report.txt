@@ -1,0 +1,12 @@
+============================================================
+Local Blast Report 
+============================================================
+
+Database ID : Database_DNA
+Database length : 59
+Query ID : Query_DNA
+Query length : 8
+Best Position : 9
+  Matches : 8
+Mismatches : 0
+Similarity :  100.00%
